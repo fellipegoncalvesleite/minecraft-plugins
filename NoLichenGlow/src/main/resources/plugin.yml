@@ -1,0 +1,6 @@
+name: NoLichenGlow
+version: ${version}
+main: com.fellipe.nolichenglow.NoLichenGlowPlugin
+api-version: '1.21'
+description: Replaces glow lichen with a non-emitting placeholder and pushes a matching resource pack.
+author: fellipe
