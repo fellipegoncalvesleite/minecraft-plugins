@@ -1,0 +1,14 @@
+# Blocks in this list are replaced with the configured placeholder whenever they
+# are placed or found during one-time chunk migration.
+blocks:
+  - GLOW_LICHEN
+
+# SCULK_VEIN is the default because it emits no light, is thin/multiface like
+# glow lichen, and can be fully retextured by the bundled resource pack.
+placeholder-block: SCULK_VEIN
+
+resource-pack:
+  url: ""
+  sha1: ""
+  required: true
+  prompt: "NoLichenGlow needs this pack to render glow lichen correctly."
